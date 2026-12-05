@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b24a44dda22706822d05c62f46cf8563a3ff18fcdd5dd62337e1a9d287c785e9",
+  "content_sha256": "238042a125baa006d4c342d92f61b8758fb379b66f04fc8357c0f39e732ba982",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -45,7 +45,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "c13b10b7bff282d52fe61b98f2fa5bcc63c133939392eed03f823aab17bba853",
+      "sha256": "9e4c68b0d15b35010506284a12c96581f081f7951c96a566133ae68a4504fb0f",
       "source_blob": null
     },
     {
@@ -459,8 +459,8 @@
       "path": "verification/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "2d63ddcbbd267fe71f924e8e14f1d5398e1d76e3209c372ce7b69604ea0bf07b",
-      "source_blob": "6fcb15ff504c2707aeb92d594dc3601a097325dc"
+      "sha256": "2234c84d94b6e9980aa76d569bf21bcf5cd8c199bed64a83f22e683c9acd3e3a",
+      "source_blob": "bcfc183f0a4b61edbc90a48ad5de21e40bd3031a"
     },
     {
       "bytes": 359,
@@ -810,8 +810,8 @@
       "path": "verification/cm-anchor/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "8bf17a716fd734f1fe4993fc5d98c5dc9aec888928e2632a54c2384f1a1e7604",
-      "source_blob": "d9d4452ebedba6fc6faae0b655958864fbb44aff"
+      "sha256": "79037b7ef98621298e21e600995ff4989a8810ea780b754ad37cd07c2d7bb47e",
+      "source_blob": "8dfafc35fef87af3a487776836e848dee3dfbf87"
     },
     {
       "bytes": 443,
@@ -850,13 +850,13 @@
       "source_blob": "8a6b4ee1f37b4086ba82689b080e3a1edb2b64b9"
     },
     {
-      "bytes": 543,
+      "bytes": 555,
       "mode": "100755",
       "path": "verification/cm-anchor/replay.sh",
       "rewrites": [],
       "role": "verification",
-      "sha256": "25d67e924a7036057e136fc37eafb3f29c4377c3c3c80608e67324e04ad33eb5",
-      "source_blob": "afe0dc7d9bee1c98ffa3b6a2fb0d3021ef45d53c"
+      "sha256": "ef00ce4906b225729867bf14829a26f9207bdf57373659d778c1e28b6d2b3342",
+      "source_blob": "4368ec3f43987e8be0816c054b052f49847764e3"
     },
     {
       "bytes": 1816,
