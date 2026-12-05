@@ -11,8 +11,12 @@ check: manuscript
 
 .PHONY: release-check
 release-check: check
+	cd verification/geometry && sha256sum --strict -c eleven_singular.sha256 && python3 check_eleven_singular.py
 	$(TEXSHELL) python3 verification/check-manuscript.py
 	uv run --no-project --with-requirements verification/green/requirements.txt python verification/green/replay.py --fast
 	bash verification/frames/replay.sh
 	python3 verification/analytic/replay.py
 	nix develop "path:$(CURDIR)/verification/arithmetic" -c bash verification/arithmetic/replay.sh
+	nix develop "path:$(CURDIR)#family" -c bash verification/family-graphs/replay.sh check
+	nix develop "path:$(CURDIR)#family" -c bash verification/family-transfer/replay.sh --root-numbers
+	nix develop "path:$(CURDIR)#family" -c bash verification/cm-anchor/replay.sh

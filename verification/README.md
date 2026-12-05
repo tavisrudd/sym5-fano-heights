@@ -19,7 +19,9 @@ uv run --no-project --with-requirements verification/green/requirements.txt pyth
 
 The fast command uses stored complex Green balls and rechecks their downstream arithmetic; the full command recomputes the mixed and diagonal continuations. Both check the supplement's integrity and compare regenerated outputs with retained certificates. Append `--pari` to either command to reproduce the independent PARI/GP comparison; this also requires `gp`. The [frame comparisons](frames/README.md) supply the geometric interpretation of the integral source and of the mixed and diagonal arithmetic frames. They were examined in three separate focused reads. The continuation program takes these comparisons as mathematical inputs. The raw Haar means $`r_{ij}`$ and archimedean contributions $`a_{ij}=-r_{ij}/7680`$ are distinct. Only the second diagonal receives the finite contribution.
 
-The [analytic enclosure](analytic/README.md) computes the derivative and primitive period independently of the regulator. The [arithmetic supplement](arithmetic/README.md) gives the small-prime saturation and local factors. For the heights of the named cycles, the following bound assumes the marked branch and two arithmetic frame comparisons in addition to the certified interval division. It gives $`|\kappa/(Rq_0)-1|<5.08\times10^{-45}`$. Rationality and equality of the quotient with the proposed center remain open.
+The [analytic enclosure](analytic/README.md) computes the derivative and primitive period independently of the regulator. The [arithmetic supplement](arithmetic/README.md) gives the small-prime saturation and local factors. For the heights of the named cycles, the following bound uses the marked branch derivatives proved in the paper and assumes the two arithmetic frame comparisons in addition to the certified interval division. It gives $`|\kappa/(Rq_0)-1|<5.08\times10^{-45}`$. Rationality and equality of the quotient with the proposed center remain open.
+
+The [characteristic-eleven singular-locus certificate](geometry/eleven_singular.md) verifies a minor of a degree-six Jacobian matrix. Together with interpolation at seven points this proves that the six displayed geometric nodes exhaust the singular locus. The optional native rank calculation uses the same matrix builder.
 
 ## Native geometric replays
 
@@ -92,6 +94,12 @@ The finite-place section supplies chart coverage and multiplicity. Its opening i
 ## Retained evidence
 
 The [evidence registry](evidence.json) records what each current command regenerates. The version 2 referee packet included the dyadic and family summaries as retained files and omitted their generators. The current supplement includes the [geometry replay sources](geometry/). The textual specialization and tame descent give the dyadic proof. The integration pilot data and generators are outside the supplement. Their numerical observations and model-based cost estimates serve as context. The period reconstruction takes the analytic derivative interval as an imported input. The [replay index](replay-index.org) collects the current commands and records these boundaries.
+
+## Other fibres and the CM anchor
+
+The [graph bundle](family-graphs/README.md) checks the rows at 167 and 223 on the rational fibre $`u=3/2`$. The [specialization replay](family-transfer/README.md) transports the published rows at 23 and 97 to $`u=78/25`$ and checks the Frobenius and root-number data for both fibres. Each pair gives a Selmer lower bound of two.
+
+The [CM anchor replay](cm-anchor/) computes the target curve and the signs of its three Hecke factors. Its derivative evaluations give numerical evidence for three simple zeros. The projector and height identities are derived in the manuscript.
 
 ## Statement coverage
 
