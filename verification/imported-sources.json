@@ -88,8 +88,8 @@
   },
   "CG": {
     "citation": "CG",
-    "pinpoint": "Section 13",
-    "used": "Image and degree of the ordered difference on the Fano surface",
+    "pinpoint": "Section 13, in particular Proposition 13.1",
+    "used": "Minimal cohomology class of the based Fano surface, and image and degree of its ordered difference.",
     "conventions": [
       {
         "aspect": "variety",
@@ -407,6 +407,102 @@
         "aspect": "weight and twist",
         "requirement": "M is pointwise pure of weight five; residue duality targets K(-1).",
         "matched": "Symmetric fifth of elliptic first cohomology; untwisted codimension-three cycle classes have eigenvalue q^3."
+      }
+    ]
+  },
+  "CCMSpecialization": {
+    "citation": "CCMSpecialization",
+    "pinpoint": "Proposition 1.6.2 and Corollary 1.6.7",
+    "used": "Compatibility of the rigid class of a specialization with the de Rham class of its relative cycle.",
+    "conventions": [
+      {
+        "aspect": "cycle and base",
+        "requirement": "A codimension-three relative cycle on a smooth scheme over the complete valuation ring.",
+        "matched": "Take the flat horizontal closure in the smooth elliptic fifth power over the lift of the exceptional open, then apply the projectors and trace."
+      }
+    ]
+  },
+  "HolmesMolchoOrecchiaPoiret": {
+    "citation": "HolmesMolchoOrecchiaPoiret",
+    "pinpoint": "Theorem 6.11",
+    "used": "Extension of the based maps to the logarithmic Picard group.",
+    "conventions": [
+      {
+        "aspect": "log structures",
+        "requirement": "A log curve over a log regular base and a log smooth test source.",
+        "matched": "The split nodal target has thickness ns, the base log structure comes from s=0, and the source has the verified product-of-nodes charts."
+      }
+    ]
+  },
+  "MolchoWise": {
+    "citation": "MolchoWise",
+    "pinpoint": "Theorem 4.14.6 and Section 3 on the tropical Picard group",
+    "used": "Tropical coordinate of the logarithmic Jacobian and its ordinary multidegree-zero kernel.",
+    "conventions": [
+      {
+        "aspect": "period lattice",
+        "requirement": "Use the tropicalization of a proper vertical log curve and its loop period in the characteristic group.",
+        "matched": "The one-loop nodal target has length n in marking units; the quotient is by ns and smooth target points lie in the kernel."
+      }
+    ]
+  },
+  "GublerTropAnalytic": {
+    "citation": "GublerTropAnalytic",
+    "pinpoint": "arXiv:math/0609383v2, §§4.6–4.10, 6.2–6.7 and 7.2–7.5",
+    "used": "Mumford orbit dimensions and reduction, polarization cocycle and ampleness, and pullback formal charts for a map to a split totally degenerate abelian variety.",
+    "conventions": [
+      {
+        "aspect": "base, charts and valuation",
+        "requirement": "split analytic torus cover, rational polyhedral subdivision and compatible affine valuation maps",
+        "matched": "The completed marking trait has period en in uniformizer units. Integral monoid charts define the model over the discrete valuation ring. The proof treats a two-node square directly by pullback of inequalities, retaining its two node equations."
+      }
+    ]
+  },
+  "HPPSUnimodular": {
+    "citation": "HPPSUnimodular",
+    "pinpoint": "arXiv:1405.1687v3, §4, especially Theorems 4.11 and 4.27, Lemmas 4.16 and 4.25, Corollary 4.18",
+    "used": "Constructive regular unimodular refinement of a dilation of a specified lattice triangulation.",
+    "conventions": [
+      {
+        "aspect": "normalization and compatibility",
+        "requirement": "lattice vertices and normalized simplex volumes in the ambient lattice",
+        "matched": "After clearing quarter-grid and determinant denominators the chamber has volume D^5. A single ordered triangulation is reflected pointwise across its walls. A separate periodic height proves global coherence."
+      }
+    ]
+  },
+  "StacksFormalAlgebraization": {
+    "citation": "StacksFormalAlgebraization",
+    "pinpoint": "Tag 089A, Theorem 30.28.4",
+    "used": "Polarized algebraization of each formal Mumford model over its complete trait.",
+    "conventions": [
+      {
+        "aspect": "algebraization",
+        "requirement": "proper formal thickenings over a complete Noetherian base with ample special-fibre line bundle",
+        "matched": "The periodic split Mumford model has the integral strictly convex support function and polarization cocycle of the chamber construction."
+      }
+    ]
+  },
+  "StacksFormalGlue": {
+    "citation": "StacksFormalGlue",
+    "pinpoint": "More on Algebra, Theorem 15.91.18 (05ES) and Proposition 15.91.19 (05ET)",
+    "used": "Effective gluing of the section lattices of the chosen very ample bundles.",
+    "conventions": [
+      {
+        "aspect": "base and category",
+        "requirement": "Principal open and completion at a boundary point, with equal generic modules.",
+        "matched": "On the curve take an affine neighbourhood isolating the missing point and use the same finite-dimensional generic linear system."
+      }
+    ]
+  },
+  "MilneAbVarGlue": {
+    "citation": "MilneAbVarGlue",
+    "pinpoint": "Abelian Varieties, Chapter I, Proposition 8.4 and Remark 8.5",
+    "used": "Inversion on the algebraically trivial difference between two rigidified line bundles on an abelian variety.",
+    "conventions": [
+      {
+        "aspect": "polarization",
+        "requirement": "Match actual ample powers on the completed generic fibres.",
+        "matched": "Tensor a local ample line bundle with its inversion pullback so the algebraically trivial difference cancels."
       }
     ]
   }

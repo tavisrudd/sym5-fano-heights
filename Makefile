@@ -11,9 +11,14 @@ check:
 
 .PHONY: release-check
 release-check: check
+	cd verification/exceptional-open && sha256sum --strict -c SHA256SUMS
+	bash verification/exceptional-open/degrees.sh --check --portable
+	uv run --no-project --with-requirements verification/green/requirements.txt python verification/exceptional-open/pencil-check.py
 	cd verification/geometry && sha256sum --strict -c eleven_singular.sha256 && python3 check_eleven_singular.py
 	uv run --no-project --with-requirements verification/green/requirements.txt python verification/green/replay.py --fast
 	bash verification/frames/replay.sh
+	bash verification/ternary-mixed/replay.sh
+	bash verification/dyadic-mixed/replay.sh
 	python3 verification/analytic/replay.py
 	nix develop "path:$(CURDIR)/verification/arithmetic" -c bash verification/arithmetic/replay.sh
 	nix develop "path:$(CURDIR)#family" -c bash verification/family-graphs/replay.sh check

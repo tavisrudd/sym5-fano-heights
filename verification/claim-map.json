@@ -133,20 +133,20 @@
     "coverage": "absent",
     "declarations": [],
     "objects": "Three Haar means, the full height matrix of the two Fano cycles and its absolute determinant on 176c2.",
-    "hypotheses": "G2 and G3: mixed boundary and target support, and diagonal arithmetic frame comparisons. The marked branch calculation, filtered denominator and real monodromy implication are given in the manuscript.",
+    "hypotheses": "G3 for the diagonal entries and the determinant. The mixed entry follows from the mixed correction without G3.",
     "conclusion": "Outward enclosures for the three entries and absolute determinant in the identified frames.",
     "cautions": "The interval continuation and arithmetic-frame comparisons have different verification requirements. The numerical agreement does not determine the rational factor.",
-    "statement_sha256": "8c883dff141fa30ecfd20015b7868b8670c047a1e7ed39f88ef43adbb3f7427f",
+    "statement_sha256": "2be9345b50fb74dc67c94422012a0c9c8c481d169153de5aa11eb148e165d6b3",
     "terminal_sha256": null
   },
   "prop:certified-kappa": {
     "coverage": "absent",
     "declarations": [],
     "objects": "Uncompleted quintic central derivative and its ratio to the absolute determinant",
-    "hypotheses": "Euler factors, functional equation and primitive period for kappa alone. G2 and G3 enter only in the conditional comparison with the heights.",
+    "hypotheses": "Euler factors, functional equation and primitive period for kappa alone. G3 enters only in the conditional comparison with the heights.",
     "conclusion": "Two certified relative radii and two absolute relative-discrepancy bounds",
     "cautions": "The sharper calculation also uses exact central vanishing. Both discrepancy intervals contain zero.",
-    "statement_sha256": "f3696629a885648fc79810fa2965186eb505f1dc36377aa95fadc22884e9252e",
+    "statement_sha256": "661c82ba50e3554f9f01576969c87fa11e07c8c96a528d62226adb62ffe5fb61",
     "terminal_sha256": null
   },
   "prop:fano-saturation": {
@@ -195,7 +195,7 @@
     "objects": "The ordinary closure pairing and the compactly supported pairing over the exceptional line.",
     "hypotheses": "Compatible representatives on the open; on each removed fibre one ordinary restriction vanishes.",
     "conclusion": "The two traces agree.",
-    "cautions": "The required parabolic lifts and geometric restrictions for the named cycles enter through G2.",
+    "cautions": "The common-model and compact-cup propositions verify the hypotheses for the mixed cycles.",
     "terminal_sha256": null,
     "statement_sha256": "b563f33db3527db63cfe6f5c2ea58bfbd7a1602e823e945b6e2cdf55585dd15d"
   },
@@ -267,6 +267,196 @@
     "conclusion": "Two independent rational seven-adic Selmer classes on each fibre.",
     "cautions": "Only the lower bounds follow. Both root numbers are positive; analytic vanishing is conjectural.",
     "statement_sha256": "187f1e06c77166b2782cc6146c939551081b1b833f670df142d59b118a5d5edc",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-marked-classes": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The two horizontal marked traces on the positive exceptional open at eleven.",
+    "hypotheses": "Full marked pushforward, the short frame, and traces divided by each covering degree.",
+    "conclusion": "The ordinary rigid Leray classes have the stated representatives and unique compactly supported Frobenius eigenlifts.",
+    "cautions": "The compact-cup proposition compares this ordinary class and its parabolic lift with the global arithmetic degree.",
+    "statement_sha256": "7ba64f2454a323f7eb4d72f6d6ea0a46f19b598543d24494bcf0c8d59a105175",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-marked-boundary": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Horizontal closures on the equal-characteristic exceptional curve at eleven.",
+    "hypotheses": "The common model is smooth abelian at the two good punctures and adapted, split, regular and strictly semistable at the two Tate cusps.",
+    "conclusion": "Both projected restrictions vanish at the good punctures. The six-node trace vanishes on the full Tate fibre, for A at zero and B at infinity.",
+    "cautions": "The common-model proposition realizes these completed restrictions on one proper global model.",
+    "statement_sha256": "ee0ee668f3ef3e1cf46a0cca27b0586cf0970f0179c02d9a1e7b977782de1ea6",
+    "terminal_sha256": null
+  },
+  "lem:mixed-horizontal-degree": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The primitive positive polynomial of the marked horizontal abscissa pushforward and its deck quotient.",
+    "hypotheses": "Constant independent Gauss abscissae in the original short chart and exceptional valuation normalized by v(11)=1.",
+    "conclusion": "The dense graph degree bounds the u-degree including generic pushforward multiplicities, and this bounds the absolute exceptional order.",
+    "cautions": "An arithmetic comparison is needed to turn the parabolic residue into a congruence for this order.",
+    "statement_sha256": "6363c61d0deb34d4025daa47145ac1b52a9b0fcadeb6e94a54c2651b495a49b0",
+    "terminal_sha256": null
+  },
+  "lem:mixed-target-order": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The primitive horizontal quotient, normalized mixed family section, and target at u=7.",
+    "hypotheses": "Original short Gauss abscissae, marked node models, target valuation zero at the identity vertex and normalization v(11)=1.",
+    "conclusion": "The quotient has zero section offset. The norm of a family section differs from its square by a rational base factor, yielding the stated valuation formula.",
+    "cautions": "The primitive-frame proposition fixes the generic base factor; additional local models determine all other orders.",
+    "statement_sha256": "6a29279a21e701c36bafee56acee08c20018f339934fc8ec0d88ad64991cac55",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-open-lengths": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Parametrized signed mixed incidence on the positive exceptional sheet over the Gauss trait at eleven.",
+    "hypotheses": "Independent residual probe coefficients, original short abscissae, all four punctures removed, marked sources and unit twists split on étale covers.",
+    "conclusion": "Each geometric source-pair branch on the open has local length one and lifts étale over the valuation ring. Proper pushforwards include coincident branches and residue degrees.",
+    "cautions": "The assertion is local on the smooth open. The horizontal intersection proposition deals separately with all four omitted points.",
+    "statement_sha256": "8a1f5444a8e23ffc25f918d20b6cc7e3e3054c07b9496ef38beb202184c240b6",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-horizontal-intersection": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The horizontal signed divisor of the adapted abscissa probe on the normalized root cover of the arithmetic blowup at eleven.",
+    "hypotheses": "Positive exceptional sheet, independent Gauss coefficients, full marked transports, original short abscissa, and the normalized sixth-root cover.",
+    "conclusion": "The four arithmetic punctures give no source-pair incidence. Rational chart factors cancel and the horizontal intersection degree is six times the primitive exceptional order.",
+    "cautions": "The globally glued model and compact-cup proposition supply the comparison to the translated closure pairing.",
+    "statement_sha256": "5d9d8fb194d989e75707b6ef2af6f1e572e61403f6167d2889743e5a04eb6217",
+    "terminal_sha256": null
+  },
+  "lem:exceptional-tate-fan": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The fifth power of a split Tate curve on a complete marking trait and signed integral marked polygons.",
+    "hypotheses": "Marking period two or six, with integral corners and lengths and the specified two lists of slope directions. A finite separable ramification is allowed.",
+    "conclusion": "A reflected chamber refinement gives a polarized regular Mumford model with embedded stars, reduced simple normal crossings, and extensions of unit translations and inversion.",
+    "cautions": "The explicit construction uses the effective unimodular-refinement theorem inside one chamber. It is local to a complete trait.",
+    "statement_sha256": "ec9eda8b754ff424dd61900dc2b8815cdb97c62d8e1a0aeb0b2a2b0365333ae9",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-tate-closures": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "All effective signed Fano images and point sheets over the two completed Tate traits of the positive exceptional curve.",
+    "hypotheses": "Use the actual based maps, a split marked target, the chamber model after the prescribed ramification, and an independent residual probe.",
+    "conclusion": "On each orbit of a k-cell the closure has dimension at most 2−k. Every translated mixed boundary scheme is empty and its length contribution is zero.",
+    "cautions": "These lengths on the completed Tate models are used in the common compactification.",
+    "statement_sha256": "dcefd62a2240828b6cffccb17eba3778877c51a99d9b9b77112c35a70ea42814",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-global-model": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Fifth elliptic power over the positive exceptional curve in characteristic eleven.",
+    "hypotheses": "A finite field of definition and finite splitting cover with compatible Tate fans and good fibres.",
+    "conclusion": "Polarized local models and their open identifications glue to one projective smooth total space carrying inversion and the probe translations.",
+    "cautions": "The morphism to its curve has semistable fibres at the two Tate cusps.",
+    "statement_sha256": "da15f8610842fcbd30a8f117ed4d9884c45b8a21950ad4716013ec7f2c3bfdbb",
+    "terminal_sha256": null
+  },
+  "prop:exceptional-cup-degree": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Translated intersections of the effective mixed summands and compact ordinary/compact-support Leray cup.",
+    "hypotheses": "Positive exceptional sheet, unit elliptic pairing and traces divided by full finite degree.",
+    "conclusion": "The identity m=32N c_+ gives m=17,694,720 and c_+=144.",
+    "cautions": "The arithmetic incidence lengths must be preserved when choosing closed finite-field probe coefficients.",
+    "statement_sha256": "a443dc99c15bf5774afa68e0f5d5c850d7e6de73d10e933d5dab8e5d95091823",
+    "terminal_sha256": null
+  },
+  "prop:mixed-primitive-frame": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Integral smooth-parameter normalization of the rational mixed family section.",
+    "hypotheses": "Generic mixed divisor and deck norm one; every smooth rational-base fibre has order zero.",
+    "conclusion": "The frame exists uniquely up to sign, its abscissa norm is precisely the square of G, and its target scalar has order 1,105,920 at eleven.",
+    "cautions": "A frame fixed only by its CM value may have a nonconstant rational base factor.",
+    "statement_sha256": "2f11f1d6b34edd2a97290270de35c0554d49a45b3673c10f0e32e46efdcbc56a",
+    "terminal_sha256": null
+  },
+  "prop:mixed-frame-content": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Two specialized abscissa equations in the arithmetic coordinates, and their three Gauss contents.",
+    "hypotheses": "The full integer mixed divisor and actual proper pushforward degrees at the two target sections.",
+    "conclusion": "All primes off 2,3,7,11 are units. At the remaining small primes the scalar order is the content difference divided by 16.",
+    "cautions": "At two the coefficients must first be shifted and then weighted.",
+    "statement_sha256": "d79c961854bd4bc2656fec3c8b95a02009b3595ddfceea59b9f8a8015b56264a",
+    "terminal_sha256": null
+  },
+  "lem:mixed-frame-means": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Haar mean of the primitive frame on the complex family.",
+    "hypotheses": "Smooth elliptic fibres and the given punctures fixed as rational closed points by the deck involution.",
+    "conclusion": "The mean is continuous on the smooth base and sublogarithmic at every puncture.",
+    "cautions": "The fixed-iterate norm estimate is taken before the limit in the number of duplications.",
+    "statement_sha256": "5487040388656b9115d50ea38aceae33a26e706bdf183f3a2bb0a42a2235227b",
+    "terminal_sha256": null
+  },
+  "prop:mixed-primitive-potential": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Continued mixed Chen potential and Haar height of the primitive rational section.",
+    "hypotheses": "The filtered derivatives of the actual traces, the local regularized mixed primitives and the CM anchor.",
+    "conclusion": "The corrected potential equals minus the Haar log-mean divided by 2N.",
+    "cautions": "The endpoint and Chen integral must be transformed together under a gauge change.",
+    "statement_sha256": "6fbb4ce3c26b3d810f924a5a1cfe2208dbfb8e5c1ea4acb75dfe7aecdb61c133",
+    "terminal_sha256": null
+  },
+  "lem:mixed-seven-unit": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "The local arithmetic surface at (7,u) with two reciprocal chordal markings.",
+    "hypotheses": "First marking is smooth and the normalized reciprocal secants specialize on every incident trait.",
+    "conclusion": "The two target sections have unit mixed scalar at seven.",
+    "cautions": "The homogeneous branch polynomial must be squarefree at both markings in characteristic seven.",
+    "statement_sha256": "ea717961552f48395aaaaa5275e623872020b7db409e5d9db3495aa724e3a1da",
+    "terminal_sha256": null
+  },
+  "lem:mixed-three-unit": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Four primitive or transformed cubic sources and the good target abelian scheme in characteristic three.",
+    "hypotheses": "The marking s²=z is étale and all four transformed equations have empty projective singular locus.",
+    "conclusion": "The mixed target scalar is a unit at three.",
+    "cautions": "Include the cubic equation itself in the singular ideal in characteristic three.",
+    "statement_sha256": "bc77e603433bb62dba5cff49f215b3de9bbf58fc46041d183e0cb44acb5a7efe",
+    "terminal_sha256": null
+  },
+  "lem:mixed-dyadic-unit": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Two strict dyadic discs around the mixed target sections with a common boundary Gauss point.",
+    "hypotheses": "Actual six-axis polarized kernels and marked transports over the recentered regular covers.",
+    "conclusion": "The two weighted Gauss orders agree at the common boundary and vanish by the deck identity.",
+    "cautions": "The constant square-root shift fails on the full strict discs. Both the fourth-power correction and the finite flat kernel comparison are needed.",
+    "statement_sha256": "a6f94f231337309059e64d913c68326df92e3500785048437eedd699aa1f4bb4",
+    "terminal_sha256": null
+  },
+  "prop:mixed-correction": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Arithmetic mixed target frame and CM-anchored continued potential.",
+    "hypotheses": "The full traces at u=7 and the prescribed identity and good Gauss normalization at finite primes.",
+    "conclusion": "The positive absolute scalar is 11^1105920 and the complex mixed correction is +144 log(11).",
+    "cautions": "The corresponding diagonal scalar comparisons still assume G3.",
+    "statement_sha256": "bee47ae317379efb3676a82b209e628b3800a1df0e461098871af9b77c96be96",
+    "terminal_sha256": null
+  },
+  "lem:mixed-chen-periods": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Additive real holonomy of the total corrected mixed Chen potential on the smooth complex parameter line.",
+    "hypotheses": "Actual mixed primitives with exact real affine Betti jumps, regularized good gauges, and the explicit local differential system at the multiplicative parameters.",
+    "conclusion": "Every puncture has zero real period. The potential descends, and its shifted endpoint decays as the inverse fifth power of the imaginary period ratio at each multiplicative cusp.",
+    "cautions": "A bounded sector branch alone need not descend. The endpoint returns after the local affine adjustment and the circle integral of the Chen term tends to zero.",
+    "statement_sha256": "a05f0e70c758d9364e447f2cd95b45e57a0d8abd4731f63c4722fb3d5513dd3a",
     "terminal_sha256": null
   }
 }

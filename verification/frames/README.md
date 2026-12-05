@@ -74,16 +74,23 @@ c_+=\sum_x\operatorname{Res}_x Q(F_{A,x},\alpha_B),
 \qquad \nabla F_{A,x}=\alpha_A.
 ```
 
-Negation on relative degree five and moving the
-base one-form through five relative degrees contribute two minus signs. The
-32 abscissa sheets and one self-adjoint signed projector give
-$`m=32\cdot3840\,c_+`$. The inversion norm is a square, and the target-offset
-comparison gives $`m=16v_{11}(\lambda_{AB})`$. These signs and factors yield
-$`+144\log 11`$ using the arithmetic residue and degree inputs. The
-replay checks $`c_+\equiv144\pmod {11^{90}}`$ and, using the supplied degree
-bound, isolates $`m=17,694,720`$; the [ordinary-to-parabolic comparison](eleven-integral-comparison.org)
-identifies this degree with the arithmetic frame order. The
-[identity-vertex argument](eleven-toroidal.org) gives zero target offset.
+**Proved on the common compactification.** The [component tests](toric-orthogonality.org)
+identify the compact cup with the horizontal closure pairing. Negation
+on relative degree five and moving the second base one-form past the
+first relative five-form give two minus signs. The abscissa cover has
+32 sheets and the projector contributes its denominator once.
+
+**Proved for the arithmetic probe.** Every geometric source-pair branch
+on the smooth open has length one. The four puncture exclusions and
+deck cancellation of the rational chart factors give total horizontal
+degree $`6m`$ on the root cover. The [open certificates](../exceptional-open/README.md)
+check the cubic pencil and the four-coordinate degrees.
+
+**Proved for the compact cup.** Gluing the polarized completed models gives a smooth proper total space. Specializing the independent translations to a finite-field point on the constant-length open compares the translated closures with the generic arithmetic degree. The identity $`m=32\cdot3840\,c_+`$, modular recurrence and horizontal degree bound give $`m=17\,694\,720`$ and $`c_+=144`$.
+
+**Proved for the primitive frame.** Its abscissa norm is exactly the square of the primitive horizontal quotient. The [identity-vertex argument](eleven-toroidal.org) gives zero target offset, so the order of its target scalar at eleven is $`1\,105\,920`$. The Haar potential is identified by curvature, boundary growth and the CM value. The [good-prime argument](target-content.org) bounds the scalar support by $`\{2,3,7,11\}`$. The transformed ternary cubics, the reciprocal chordal specialization at seven and the two strict dyadic discs give zero at the three remaining primes. The resulting correction is $`+144\log 11`$. [Ternary smoothness](../ternary-mixed/README.md) · [Seven-adic branch check](seven-secant.txt) · [Dyadic kernels and full-disc equations](../dyadic-mixed/README.md)
+The [exceptional-line comparison](eleven-integral-comparison.org) gives
+the arithmetic model and cover conventions.
 
 ## An ordinary integral AA frame
 

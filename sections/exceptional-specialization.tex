@@ -1,11 +1,15 @@
 \paragraph{Exceptional specialization: the formal comparison.}
 Let \(k\) be a finite field of characteristic \(11\), let
 \(C=\mathbf P^1_k\), and put \(U=C\setminus D\), where
-\(D=\{0,5,-27,\infty\}\). After a finite extension of \(k\), take a
-smooth proper sixfold \(X\) mapping to \(C\), smooth over \(U\), with
-reduced normal-crossings fibres over \(D\). Write \(j:X_U\hookrightarrow X\)
-and \(i:X_D\hookrightarrow X\). Existence of this common model with the marked boundary data is part of
-G2. For the computation of \(c_+\) use rigid cohomology over the
+\(D=\{0,5,-27,\infty\}\). Use a finite splitting cover \(C'\to C\) of smooth proper
+curves, allowing ramification at \(D\), and put \(U'=C'\times_C U\).
+Use the common model of Proposition~\ref{prop:exceptional-global-model}, written \(X\to C'\), smooth over
+\(U'\) with reduced normal-crossings fibres over \(C'\setminus U'\).
+In the lemmas write \(X_U\) and \(X_D\) for this open and its
+complement, with inclusions \(j\) and \(i\). A finite extension of
+constants alone cannot split the quadratic twist at \(5\), since
+\((z-5)(z+27)\) has odd valuation there.
+For the computation of \(c_+\) use rigid cohomology over the
 finite residue field, with compact support for the parabolic lifts
 and ordinary cohomology for the closure classes. Properness of
 \(X_U\to U\) and the relative projector identify the degree-one
@@ -76,8 +80,16 @@ The source whose restriction vanishes may depend on the fibre.
 Write \(\bar a_c,\bar b_c\) for the images in \(H^6(X)\).
 Localization gives \(a-\bar a_c=i_*u\) and
 \(b-\bar b_c=i_*v\) for classes with support on \(X_D\).
-Also \(i^*\bar a_c=i^*\bar b_c=0\). Thus the two cross terms with
-one compactly supported class vanish by the projection formula.
+For a closed fibre inclusion \(i\), cohomology with support is
+computed on the fibre with coefficients in \(i^!\mathbf Q_\ell\)
+in the \'etale realization. Its module action by ordinary classes on
+\(X\) factors through \(i^*\): cup with \(a\) on a supported
+class \(w\), followed by forgetting support, is the image of
+\(i^*a\smile w\). This follows from the module action
+\(i^*\mathbf Q_\ell\otimes i^!\mathbf Q_\ell\to i^!\mathbf Q_\ell\)
+and the counit \(i_*i^!\to 1\), without a smoothness or purity
+assumption on the fibre. Also \(i^*\bar a_c=i^*\bar b_c=0\).
+Thus the two cross terms with one compactly supported class vanish.
 The remaining product is a sum of contributions from the disjoint
 fibres. On a fibre where \(i^*a=0\), it equals the pairing of the
 supported difference for \(b\) with \(a\), hence vanishes by the
