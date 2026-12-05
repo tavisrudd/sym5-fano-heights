@@ -1,5 +1,5 @@
 {
-  "content_sha256": "992c2afffdf47b603ddb10f4a2d7e5b2eaa0a5b344bcdba883776b5f8451944f",
+  "content_sha256": "674e50f46a63b2bf5d005c591c9610644a123567c682914ce455e32b662d766f",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -32,30 +32,30 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 1389,
+      "bytes": 1187,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [],
       "role": "support",
-      "sha256": "f3f4bd69a525781b930003aacf84ca0c223f13533cdf45c895673cc72f59ac0c",
-      "source_blob": "5463dd4003ec7ec055ae7e60a5ce9a82d65ac7f7"
+      "sha256": "a9777a0516091db2397eb6fc932a0f24098d1e741da905326f081bd285805d07",
+      "source_blob": "8bc6bd885d3e01074feb0fe9b52d242993720ee6"
     },
     {
       "bytes": 503,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "dd4a6130074e73aac620250f00579ac78802ad711dda885bdfafa89553be4a14",
+      "sha256": "085cbeb537db2005b9af24053ecbcbb334b5d36f7651bf266de6d7fddcbee62c",
       "source_blob": null
     },
     {
-      "bytes": 3317,
+      "bytes": 3174,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "cee47a3db39f094f4b2760cf93aa2bc1fc1505e88f8d7776f37e12b92577079b",
-      "source_blob": "8c886dfb1dd68cc7a4e5120e64ec5f942a191b32"
+      "sha256": "6c877df7d22cbfdebac4861ce9aea0976db94f6f27fde2827c113623448a31bb",
+      "source_blob": "a7037b678ade6998f0d7dc2cc5a93e2808826b15"
     },
     {
       "bytes": 567,
@@ -292,22 +292,22 @@
       "source_blob": "81aa64c08804c40d06fd2ead21ccdc6d3d2348b3"
     },
     {
-      "bytes": 514975,
+      "bytes": 516132,
       "mode": "100644",
       "path": "sym5_fano_heights.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "a4dcc37761d9257ff707d548fdd56022a032718dbaedbbe686cc8055c7688340",
-      "source_blob": "fc0894cee6a95d5d8ff6a4b068e6615f53f28b16"
+      "sha256": "f25e3cb758e034a29408e603029988f4880484d580e75cdd859af38b4e118cce",
+      "source_blob": "4496407671b29c2cd0fe8694b69491415de29366"
     },
     {
-      "bytes": 10876,
+      "bytes": 11328,
       "mode": "100644",
       "path": "sym5_fano_heights.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "e377c086866910de51554dce9edf7b40ad4916dd7487dfcf8458e9661aff3245",
-      "source_blob": "d3ecb401b995e95496e212ffde5ab2a289292a01"
+      "sha256": "0aa5f9c720132fc4c6e51cd0e1178b6d965fc76906b0a6f252f5313d71e6caeb",
+      "source_blob": "2e91670770a10c2384d61d0e9c53a03ab184807b"
     },
     {
       "bytes": 10963,
