@@ -256,13 +256,13 @@
   },
   "Miller": {
     "citation": "Miller",
-    "pinpoint": "Definition 1.1, Theorems 1.2 and 7.7, proof of Theorem 7.4, Table 3",
+    "pinpoint": "arXiv:1010.2431v3, Definition 1.1, Theorems 1.2 and 7.7, proof of Theorem 7.4 and Table 3",
     "used": "Five-primary elliptic descent for the twist",
     "conventions": [
       {
         "aspect": "application",
         "requirement": "isogeny class and rank match the certified conductor range",
-        "matched": "The twist has conductor 4400 and belongs to the rank-one isogeny class s. The specific prime and exception list enter the proof."
+        "matched": "The optimal curve 4400s1 has rank one and irreducible five-torsion. Table 3 lists the optimal curves with nontrivial analytic five-part in the conductor range, all of rank zero. The rational degree-three isogeny transfers the resulting vanishing to 4400s2."
       }
     ]
   },
@@ -359,6 +359,11 @@
         "aspect": "application",
         "requirement": "Odd coefficient prime and a perfect integral antisymmetric pairing",
         "matched": "The quintic cup pairing identifies the actual Tate dual with the monomial lattice away from 2 and 5."
+      },
+      {
+        "aspect": "nonunimodular quintic lattice at five",
+        "requirement": "Use perfect duality for the two finite quotients. Apply the skew-symmetry theorem to an integrally unimodular alternating lattice.",
+        "matched": "The isogeny induced by five times cup is injective on the finite quotients and hence bijective. Its skew-symmetry is obtained by restricting the pairing for T direct sum its Tate dual."
       }
     ]
   },
@@ -580,6 +585,54 @@
         "aspect": "parameters",
         "requirement": "The two local moduli are parameters for the universal source and target deformations.",
         "matched": "The coarse z is recovered from the two j-invariants, giving vertical orders zero and six in v_3(3)=1 units."
+      }
+    ]
+  },
+  "AltmanKleiman": {
+    "citation": "AltmanKleiman",
+    "pinpoint": "Theorem (4.2), applied to the relative Fano scheme of lines on a smooth cubic threefold.",
+    "used": "Relative smoothness of the Fano surface and the two-dimensional tangent kernel.",
+    "conventions": [
+      {
+        "aspect": "base and degree",
+        "requirement": "A line on a cubic hypersurface smooth along the line, with the relative Hilbert scheme of lines.",
+        "matched": "Both marked cubics over the traits above 181 have smooth cubic special fibres in projective four-space. The tangent dimensions are six minus four."
+      }
+    ]
+  },
+  "IllusieZheng": {
+    "citation": "IllusieZheng",
+    "pinpoint": "Notation 1.5, especially (1.5.1)–(1.5.2).",
+    "used": "Quotient and classifying stack conventions for cyclic equivariant étale cohomology.",
+    "conventions": [
+      {
+        "aspect": "group action",
+        "requirement": "Use the quotient stack of the indicated group acting on the variety.",
+        "matched": "The constant cyclic group of order five acts on a smooth surface and permutes the five elliptic factors. The arithmetic trace formula is proved using purity and the free complement over the finite field."
+      }
+    ]
+  },
+  "CremonaEC": {
+    "citation": "CremonaEC",
+    "pinpoint": "Elliptic Curve Data, revision 6fedd3ab463a70e52061ebc0b04832ad19fd2e01. Conductor 4400, class s, rows 1 and 2 of allcurves.00000-09999 and opt_man.00000-09999, row 1 of allisog.00000-09999.",
+    "used": "Rank, models, optimal member and isogeny degree for the elliptic descent at five",
+    "conventions": [
+      {
+        "aspect": "Cremona labels and models",
+        "requirement": "identify the optimal model of the same rank and transfer its five-primary result",
+        "matched": "The rank is one. The optimal member 4400s1 has coefficients [0,1,0,67,263]. The second member 4400s2 has coefficients [0,1,0,-1933,32263]. Their isogeny degree is three."
+      }
+    ]
+  },
+  "NewtonThorne": {
+    "citation": "NewtonThorne",
+    "pinpoint": "Symmetric power functoriality for holomorphic modular forms, II, Theorem A and Corollary B (arXiv:2009.07180v2)",
+    "used": "Symmetric-fifth automorphy, hence analytic continuation and the functional equation for the non-CM rational fibre",
+    "conventions": [
+      {
+        "aspect": "arithmetic normalization",
+        "requirement": "weight-six functional equation with central argument three",
+        "matched": "At u=3/2 the elliptic curve has multiplicative reduction at 29. PARI supplies the local parameters in sym5.local."
       }
     ]
   }
