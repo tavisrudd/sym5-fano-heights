@@ -1,0 +1,64 @@
+{
+  "dyadic": {
+    "role": "Dyadic finite arithmetic and integral-coordinate controls; specialization and tame descent are proved in the text.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/geometry/replay.sh"
+    ]
+  },
+  "marking": {
+    "role": "Finite sign and determinant controls on the based markings.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/geometry/replay.sh"
+    ]
+  },
+  "walls": {
+    "role": "Independent summation of the signed wall records; the geometric atlas is an input.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "python3 verification/replay.py",
+      "python3 verification/crossing-example.py",
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/wall/plane-witness.sh",
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/wall/replay.sh --offsets",
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/wall/control.sh --all"
+    ]
+  },
+  "theta": {
+    "role": "Independent ranks of the two retained theta row matrices on both sheets; the cited construction supplies the evaluation points.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "python3 verification/replay.py",
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/theta/replay.sh --line-inputs",
+      "bash verification/theta/replay.sh"
+    ]
+  },
+  "cm": {
+    "role": "Both smoothness checks for the self-reciprocal cubic over the characteristic-23 residue fields.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "python3 verification/replay.py"
+    ]
+  },
+  "family": {
+    "role": "Reciprocal parameter and fibre scaling controls; conjugation and cycle specialization are mathematical inputs.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "nix develop \"path:$ERGODIS_SOURCE/nix\" -c bash verification/geometry/replay.sh"
+    ]
+  },
+  "recognition": {
+    "role": "Preassigned test sizes, certified imported period interval, and independent interval comparator controls.",
+    "checksum_manifest": "verification/SHA256SUMS",
+    "commands": [
+      "python3 verification/replay.py"
+    ]
+  },
+  "green": {
+    "role": "Interval transport for the two diagonals and mixed entry, arithmetic frame translation, finite determinant and bounded candidate comparison under the stated geometric hypotheses.",
+    "checksum_manifest": "verification/green/SHA256SUMS",
+    "commands": [
+      "uv run --no-project --with-requirements verification/green/requirements.txt python verification/green/replay.py"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+#+title: Heights verification replay index
+
+All commands run from the paper directory. The [[file:README.md][verification guide]] gives the public Ergodis pin, build instructions and boundaries of the checks.
+
+* Release and portable arithmetic
+
+#+begin_src sh
+make release-check
+python3 verification/check.py
+(cd verification && sha256sum --strict -c SHA256SUMS)
+python3 verification/crossing-example.py
+#+end_src
+
+The release gate includes a byte comparison of the tracked PDF against a pinned build, the portable finite checks and the fast Green replay. The portable checks aggregate recorded wall rows, row-reduce theta matrices, check smoothness and periods, and test recognition. They rely on the geometric arguments identifying the supplied rows and their multiplicities.
+
+* Green continuation
+
+#+begin_src sh
+uv run --no-project --with-requirements verification/green/requirements.txt python verification/green/replay.py --fast
+uv run --no-project --with-requirements verification/green/requirements.txt python verification/green/replay.py
+#+end_src
+
+The fast replay uses stored complex Green balls; the full replay recomputes the mixed and diagonal continuations. Add =--pari= to either command, with PARI/GP available, to replay the independent numerical leading coefficient. Both recheck the arithmetic and compare outputs with the retained certificates. The resulting height determinant remains conditional on the three geometric identifications in the manuscript.
+
+* Native geometry
+
+Build the pinned public Ergodis library in its Nix shell and set =ERGODIS_RLIB= as described in the [[file:README.md][verification guide]]. In that same shell run:
+
+#+begin_src sh
+bash verification/geometry/replay.sh
+bash verification/wall/plane-witness.sh
+bash verification/wall/replay.sh --offsets
+bash verification/wall/control.sh --sample
+bash verification/theta/replay.sh --line-inputs
+bash verification/theta/replay.sh
+#+end_src
+
+The geometry replay checks the dyadic data, family and marking; the wall and theta commands regenerate the marked examples, residual matrices and selected certificates. The final theta command uses the Python packages identified in the guide.
+
+For longer checks of the wall table and the reciprocal representatives:
+
+#+begin_src sh
+bash verification/wall/replay.sh --full
+bash verification/wall/control.sh --all
+#+end_src
+
+Both counters use the same geometric charts. Chart coverage and multiplicity are established by the manuscript's arguments, not by this independent arithmetic comparison.
