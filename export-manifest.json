@@ -1,5 +1,5 @@
 {
-  "content_sha256": "aa00858cb178d53a8f63658ea43830dfa483f3e03d18d659613cbf960c46d48a",
+  "content_sha256": "7b1477a1c21917fd9c73871892deaa213c20cf2df4d600dfac0665bdd8d29e9c",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -45,7 +45,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "cb5ba046fcd444a334c68ee777e303658a45c69936bb2f86af363220a9cb125a",
+      "sha256": "c84c079911c71ace6824ac8c931c0dba4e74da7119fb1ef3d4ee4a799f5e9a23",
       "source_blob": null
     },
     {
@@ -139,13 +139,13 @@
       "source_blob": "1350a91a5e8ef3861fe87a8044f13a2c65c667f1"
     },
     {
-      "bytes": 7914,
+      "bytes": 7672,
       "mode": "100644",
       "path": "sections/comparison.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "7e4fb5659bc00455e8fae8b69a8dea854c5c03e2c520ad4da98ba101523db129",
-      "source_blob": "7962be70b0d583ad4c03a4da76f6e18a1a200d6f"
+      "sha256": "c86d742c9ea74c86163427d41a3adc70fb8fee625754a8e9128ac0ddecd7a7e0",
+      "source_blob": "745dfdb9e29d925c126e6d7425b13a505eed65d2"
     },
     {
       "bytes": 1481,
@@ -427,13 +427,13 @@
       "source_blob": "81aa64c08804c40d06fd2ead21ccdc6d3d2348b3"
     },
     {
-      "bytes": 801746,
+      "bytes": 801436,
       "mode": "100644",
       "path": "sym5_fano_heights.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "b9ceb0501b42bf50b0e2eeaa83bd833ceebca717d7c147eda1428a324083ec07",
-      "source_blob": "fa21772ac0140d5a4b84f141acde5ce653311a5f"
+      "sha256": "a39b91330f9a6e0bd5775662ad4ca6562d209e45d6c9bbc7fd2158a9ef11212b",
+      "source_blob": "874b96c0b43b8a3ab7f296b6e57ea5b8d2342860"
     },
     {
       "bytes": 12727,
@@ -445,13 +445,13 @@
       "source_blob": "76d0d8806cfeb39384dde0f277afccb66e57c804"
     },
     {
-      "bytes": 12617,
+      "bytes": 12499,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "a8d8af12e74e6f8ca84ef72b6595b0df95b2ba9963c0e54232d490b64134681d",
-      "source_blob": "505a2ce4e914fc402b0627a735c583c0c98e30b9"
+      "sha256": "7c35f5baf5869ca6b2a3208239089f7133b8b8c6f4624d2d93564c2e218ba381",
+      "source_blob": "70cc9572a379435d5055264f900956bcf40ee60a"
     },
     {
       "bytes": 6041,
@@ -459,8 +459,8 @@
       "path": "verification/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "5b0e55452492d8391f212089a7e092adce75d0e1b5e01274770d1ab7b3838801",
-      "source_blob": "d0a3e3ec96fd2156a7b9957cdd65a34725ffcd86"
+      "sha256": "b45bd671629d4045f3675b57eb2aa6022c32ed9afd294e0b5270f6d3f5343550",
+      "source_blob": "0438c9477d6b9c96facd90a6cb93b0f115f2a714"
     },
     {
       "bytes": 359,
@@ -1894,13 +1894,13 @@
       "source_blob": "b12d7b5945aa6f6185a5a5de74ebac43add167ab"
     },
     {
-      "bytes": 3138,
+      "bytes": 3141,
       "mode": "100644",
       "path": "verification/five-index/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "a649a89358c04c2b5f2c0fe405873f6f8d2ae2b5fe76ee1dfbe2d319aded31ff",
-      "source_blob": "48d650b6b0bdb634279ff74f809f97b683c880a5"
+      "sha256": "dacb15104997112020b29ce8b7a6fa77dad1cb9489c8f157c597bdeed7ca0c3c",
+      "source_blob": "f6387a4d4bcf8cec4330a31e65e31ae9727bb868"
     },
     {
       "bytes": 1680,
@@ -1908,8 +1908,8 @@
       "path": "verification/five-index/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "dce3fa8f448d4a3ff192018c266e0f51c83f96e3b6831823dc3b9df4e633be40",
-      "source_blob": "f84ce4d70d68b133a430c655aa09e7185b792c2d"
+      "sha256": "eaea1718494485e7e172e7b905921364c9c022e195384642437a6387af5dc3cb",
+      "source_blob": "823ec4f033a92778d0991eed791121422d304d40"
     },
     {
       "bytes": 8970,
@@ -2875,13 +2875,13 @@
       "source_blob": "5105c4ca1c46e5b898b68c5023fe731e2b543870"
     },
     {
-      "bytes": 8226,
+      "bytes": 8223,
       "mode": "100644",
       "path": "verification/recognize.py",
       "rewrites": [],
       "role": "verification",
-      "sha256": "cf81f86f22d544450f4a2bb37983e144bc15474feb9176b8b3f3abcd5320423f",
-      "source_blob": "e2ada8f70450916b9bf1774393076df8e3607740"
+      "sha256": "8d413de26b99fa6b3f90fdf39931636c7092b0e8cd8f4a0ca0e2cead418210e9",
+      "source_blob": "c9088b576f9f61797bbaaa6593b6ec16ff8a3758"
     },
     {
       "bytes": 4263,
