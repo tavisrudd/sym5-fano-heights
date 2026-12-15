@@ -1,5 +1,5 @@
 {
-  "content_sha256": "1a7e4ddf1f4b08925a076b5ae5d852c46f2a7676e1e7a56725f720c3136b99a9",
+  "content_sha256": "e18c32d07a33015eea9f0bc02484d4cd8108f3e242b1d484f16d4f25d420ac95",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -40,30 +40,30 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 1827,
+      "bytes": 2068,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [],
       "role": "support",
-      "sha256": "f1745c0b8c81f8e1d249f02794e601b2c9246e3289982f3a49821ce1681d1e87",
-      "source_blob": "44633650cc34789aafb6f1b282c7a0a7292a394d"
+      "sha256": "fdaf800c1079f70359dab41e4cc40d7d9d2bf68d499a2e56db3c7daace82a5ce",
+      "source_blob": "d94ae6bc3210790f60414c9e832ec5af65bfc91a"
     },
     {
       "bytes": 503,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "3f15ec3bb796adb9407235f0361bb25dd55406b2a75a26b6519e91bbee723d1b",
+      "sha256": "3583bbd736dcce45e628e3ba759715ced5e261c7bdf0807b17721439a4fc8a44",
       "source_blob": null
     },
     {
-      "bytes": 8465,
+      "bytes": 12995,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "d293ac0a2cb2bfbe3c4caa8d5019c09d2b53447d2d550a71e68c76eb5ab399ad",
-      "source_blob": "671833f6e4a5c7cd0588aa92191507b04a48aaff"
+      "sha256": "4f204ed101f5f8b0ce6ecf641a0da3a13d673ad18e9f6890d743732bfc4b07ad",
+      "source_blob": "d4dc9574b496231947b8661e787487ef11b87504"
     },
     {
       "bytes": 567,
@@ -75,13 +75,13 @@
       "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
     },
     {
-      "bytes": 751,
+      "bytes": 849,
       "mode": "100644",
       "path": "flake.nix",
       "rewrites": [],
       "role": "support",
-      "sha256": "8a5147a966cbb446f6edc0828b32ff0f73fdedef4f52ce9fbb01e1fe1b37f0cf",
-      "source_blob": "a2600d003d054093445b8ee9d5d5bd44eda36658"
+      "sha256": "1b3f07e843bf2924b890671f637180ddd2fb6d2eacc7e47b0139e55acf0604f6",
+      "source_blob": "29d513d62370728d409da8e6e1be1f00f8ff71d2"
     },
     {
       "bytes": 158,
@@ -152,8 +152,8 @@
       "path": "sections/comparison.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "d8e49ff8dc7cb44b623dc3b0b5077fb64d466f32dc9f2b8aa51b24262b98997c",
-      "source_blob": "354b7bba611a0cc2c15265eeaf6d790e8e434988"
+      "sha256": "5c4bb719b8d3cee7ae0510e2d3042a5885864e950c2b983de001b33e2923ba98",
+      "source_blob": "bb067e44525d74efab4ea6bc1ed202446638c559"
     },
     {
       "bytes": 1481,
@@ -431,8 +431,8 @@
       "path": "sym5_fano_heights.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "3654720a8b47d944c336915b7e8eb0b2e9ea837590f6264a9d589645f6e6f078",
-      "source_blob": "8979fe5680ea3b61f5bd3dd2d8bf3a5721a923d0"
+      "sha256": "2d03415a6e8b4370174769dd56d3b036a048c1a2205f3c67b3f9e6cbbd78935c",
+      "source_blob": "25fa8b9c6281f89a95937e6f4fde1d1f5c26992f"
     },
     {
       "bytes": 11640,
@@ -3286,6 +3286,96 @@
       "role": "verification",
       "sha256": "0dd1fa72141bed6ab7123245c5ed1ecf2f43ef69c9e1abd4e47087357249a54a",
       "source_blob": "60214993d016c6b55ca4117c66a09a32fb109645"
+    },
+    {
+      "bytes": 2662,
+      "mode": "100644",
+      "path": "visual_proof/build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "42137caf47f7322ef12ca2c34f8e62ebd0ebe75246aeb532ce65587ae9a13035",
+      "source_blob": "8750c01475c9dc6b1b274efb87f021b37c7d0f2f"
+    },
+    {
+      "bytes": 706170,
+      "mode": "100644",
+      "path": "visual_proof/guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "4df903db378998812f18e04ca602116f4fd06abef5dede5f0550c7c327717a8c",
+      "source_blob": "f950ce82e9d5011e2ae3c9c5f908d7400e20f678"
+    },
+    {
+      "bytes": 19885,
+      "mode": "100644",
+      "path": "visual_proof/guide.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "1c6e186427d550a5cf5fe9fef8f35cfe701bb50e5c5d92021730758e21f220b3",
+      "source_blob": "9f55ce712d77cae8a16b06a053fca325756ff589"
+    },
+    {
+      "bytes": 154166,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "d589ba894c1dc3fe93594c59c044411120ec9ba1e6aab2aed4009f19921d69fe",
+      "source_blob": "fb6d1e56aba1cc55cdb29a9abbf870bc443865d1"
+    },
+    {
+      "bytes": 324860,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "5ba35a9c7557dc17b27bc0109d1999d7a9fb05a37b241eeb855429d826cdd747",
+      "source_blob": "a0f264615a93ba641065f33542ee328787d8a004"
+    },
+    {
+      "bytes": 297951,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "6fa584ca6f62ba2e8396c7920266bbcec506742752bae46db7d9ef236c18574f",
+      "source_blob": "ce640335882f1015e2edd425f002d8e2556205d5"
+    },
+    {
+      "bytes": 311834,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "04b49e03827aee2702ced93f507cb7f77ead442268b2da93eab3731cc11fbdaa",
+      "source_blob": "46cf56171fd14ce471897cf4e3960e2df2ec755d"
+    },
+    {
+      "bytes": 269607,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "19449eabe0b13e1ce0dbf4ee62af062bb0c1580f21ccb19c13df3a34eaff5595",
+      "source_blob": "89fc6f560c0fa0310544f049651e6b610ba1241e"
+    },
+    {
+      "bytes": 283756,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-6.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "d7e35f4fdd8848e1af2c167943f1c02df035701a76b5e827e831ece47199a9bb",
+      "source_blob": "e6bd138a551f18fe62d054627debeca13ed71de4"
+    },
+    {
+      "bytes": 304472,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-7.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "c5fc43df7e33b771cf8d7bb89838ea869b2e99021b474467fab7d2785bc7b32e",
+      "source_blob": "91272337c2425e5707899a04ef15659e22a2afa3"
     }
   ],
   "github": "tavisrudd/sym5-fano-heights",
