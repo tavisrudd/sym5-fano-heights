@@ -1,4 +1,4 @@
-\section{Testing the quadratic coefficient}\label{sec:comparison}
+\section{Testing the leading coefficient}\label{sec:comparison}
 
 Let \(q=\kappa/R\) in the normalization of Section~\ref{sec:analytic-enclosure}.
 \paragraph{The independent numerical check.}
@@ -58,30 +58,71 @@ encloses \(q\) using a bracket for \(\kappa\) of relative width below \(10^{-7}\
 determinant ball. Exactly one element of \(\mathcal S\) lies within
 relative distance \(4\cdot10^{-7}\) of that interval, namely
 \(q_0\), with \(x=1/405\) and \(j=0\). For \(a,b\le100\) there is none.
-Within the final enclosure \(q_0\) is unique among all rationals of
-bounded denominator. If \(a/b\ne q_0\) then
-\(|a/b-q_0|\ge1/(2^{13}11^3b)\), while every point of the enclosure
-lies within \(5.08\cdot10^{-45}q_0\) of \(q_0\). Hence any other
-rational in the enclosure has \(b>1/(5.08\cdot10^{-45})>10^{44}\).
-The factorization of \(q_0\) is compared with the local factors in
-Proposition~\ref{prop:leading-term-criterion}. There the cancellation
-of \(11^3\) by \(c_{11}\) and of \(3^4\cdot5\) by the index data are
-consistency observations under the hypotheses of that proposition;
-the power of two remains free.
+To see what the full precision implies without a search, write
+\(M=2^{13}11^3\) and \(r=q/q_0=Mq\). The denominator of \(r\)
+measures the part of the denominator of \(q\) left after cancellation
+against \(M\).
 
 \paragraph{The enclosure.}
-Propositions~\ref{prop:green-heights}
-and~\ref{prop:certified-kappa} give
+Propositions~\ref{prop:green-heights} and~\ref{prop:certified-kappa} give
 \[
  Rq_0=11.778004872730921137929987749250514\ldots,\qquad
- \left|\frac{\kappa}{Rq_0}-1\right|<5.08\cdot10^{-45}.
+ |r-1|<\delta=3.208\cdot10^{-49}.
 \]
-The signed discrepancy interval contains zero. No denominator bound
-is known that would turn this enclosure into exact equality.
+The signed discrepancy interval contains zero. Retaining the constant
+term independently gives \(|r-1|<5.08\cdot10^{-45}\), which already
+excludes other rationals of denominator at most \(10^{44}\) for \(q\).
 
-This comparison retains the constant term in the completed function.
-The leading-term criterion in Proposition~\ref{prop:leading-term-criterion}
-assumes both \(L(3)=0\) and (H1)--(H5).
+\begin{proposition}[Separation of competing values]\label{prop:quotient-gap}
+\coverage{absent}\uses{prop:certified-kappa,prop:leading-term-criterion,prop:fano-saturation,thm:five-dual-index}
+If \(q=a/b\ne q_0\) in lowest terms, write \(r=U/V\) in lowest terms
+with positive denominators. Then
+\[
+ V=\frac{b}{\gcd(M,b)},\qquad
+ \min(U,V)>3.117\cdot10^{48}.
+\]
+If \(r\) is a rational square, then \(\min(U,V)>3.88\cdot10^{97}\).
+
+Assume now (H1)--(H5) and the normalized leading-term formula.
+Write \(N=I/180=2^h n\) and \(s=2^g t\), with \(n,t\) odd, and
+put \(C=\gcd(t,n^2)\). If \(q\ne q_0\), then
+\[
+ \max\{t/C,n^2/C\}>3.117\cdot10^{48}.
+\]
+The lower bound improves to \(3.88\cdot10^{97}\) if \(t\) is a
+square and \(10+k_2+j_2+g-2h\) is even.
+\end{proposition}
+
+\begin{proof}
+Coprimality gives the formula for \(V\). Since \(U\ne V\),
+\(1\le |U-V|<\delta V\), so both entries exceed
+\(1/\delta-1>3.117\cdot10^{48}\).
+For \(r=(u/v)^2\) with \(u,v\) positive and coprime, we have
+\[
+ \frac1v\le\left|\frac uv-1\right|
+ =\frac{|r-1|}{1+\sqrt r}<\frac{\delta}{1+\sqrt{1-\delta}}.
+\]
+Since \(\sqrt{1-\delta}>1-\delta\), both \(u\) and \(v\) exceed
+\(6.23\cdot10^{48}\). Squaring gives the claim.
+
+Proposition~\ref{prop:fano-saturation} gives \(N\in\mathbf Z\).
+Using \(J=5\cdot2^{j_2}\) from Theorem~\ref{thm:five-dual-index}
+in~\eqref{eq:candidate} gives
+\[
+ r=2^{10+k_2+j_2}\frac{s}{N^2}
+   =2^{10+k_2+j_2+g-2h}\frac{t/C}{n^2/C}.
+\]
+The last fraction has coprime odd entries. If the exponent is
+nonnegative then \(V=n^2/C\). Otherwise \(U=t/C\).
+The stated square and parity conditions make \(r\) a rational square.
+\end{proof}
+
+Thus, under the arithmetic assumptions and the formula, a different
+value forces \(n>1.76\cdot10^{24}\) or \(t>3.117\cdot10^{48}\),
+whatever the dyadic volume. No bound in the opposite direction
+is known that would imply equality. The unresolved factor \(2^{13}\)
+in the proposed denominator is discussed in
+Section~\ref{sec:arithmetic}.
 
 \begin{problem}[Arithmetic identification of the regulator]\label{prob:archimedean}
 \coverage{absent}\uses{prop:green-heights}
@@ -108,7 +149,7 @@ The persistent record is
 \href{https://doi.org/10.5281/zenodo.24852205}{doi:10.5281/zenodo.24852205}.
 For this version, match the SHA-256 of \path{verification/SHA256SUMS}:
 \begin{verbatim}
-9755d6703ccd199938891da09c3718f30863d7b0cc78b0921ef7eee39a7d1339
+0fdb8f8a115b8267b9ea3f0e616a784d82dd0ef05aeff17006c54b71692f4ce5
 \end{verbatim}
 It identifies the exact evidence independently of the version shown on the
 repository landing page.

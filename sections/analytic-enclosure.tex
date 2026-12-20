@@ -14,7 +14,7 @@ The factorial extracts the quadratic Taylor coefficient. We compare
 \(\kappa\) with \(Rq_0\), where \(q_0=1/(2^{13}11^3)\).
 
 \begin{proposition}[Analytic enclosure and comparison]\label{prop:certified-kappa}
-\coverage{absent}\imports{Rudd,DW}\uses{prop:green-heights}\evidence{analytic-kappa}
+\coverage{absent}\imports{Rudd,RuddOrder,DW}\uses{prop:green-heights}\evidence{analytic-kappa}
 The interval
 \[
 \begin{split}
@@ -23,19 +23,19 @@ The interval
 \end{split}
 \]
 contains \(\kappa\) and has radius divided by midpoint below
-\(5.08\cdot10^{-45}\). Using also \(L(3)=0\) gives the interval
+\(5.08\cdot10^{-45}\). Using \(L(3)=0\) from \cite[Theorem~1.2]{RuddOrder} gives the interval
 \[
 \begin{split}
 [\,11.7780048727309211379299877492505141366301569672467944803240,\ &\\
   11.7780048727309211379299877492505141366301569672543510777253\,]&
 \end{split}
 \]
-with radius divided by midpoint below \(3.21\cdot10^{-49}\).
+with radius divided by midpoint below \(3.208\cdot10^{-49}\).
 With the determinant enclosure of Proposition~\ref{prop:green-heights}, the height comparison satisfies
 \[
  \left|\frac{\kappa}{Rq_0}-1\right|<5.08\cdot10^{-45},
  \qquad
- \left|\frac{\kappa}{Rq_0}-1\right|<3.21\cdot10^{-49}
+ \left|\frac{\kappa}{Rq_0}-1\right|<3.208\cdot10^{-49}
        \quad\text{using }L(3)=0 .
 \]
 Both signed discrepancy intervals contain zero.
@@ -77,9 +77,10 @@ Since \(G(0)=2\) and \(\Phi'(0)=0\), coefficient extraction gives
  \frac{L''(3)}2=\frac{A_3}2+\frac{b^2-b'}4 A_1 .
 \]
 The first bound retains both terms. Since \(A_1=\Phi(0)=2L(3)\),
-the second bound drops the correction term under the additional
-assumption \(L(3)=0\). Either (P) or (D) of \cite[\S6.5]{Rudd}
-suffices by \cite[Theorem~1.2]{Rudd}.
+the order theorem~\cite[Theorem~1.2]{RuddOrder} makes the second
+term zero. The narrower bound uses only this consequence of that
+theorem. The first bound uses neither its vanishing result nor
+its derivative estimates.
 
 \paragraph{Integral and quadrature bounds.}
 Let \(a_n\) be the Dirichlet coefficients. For a good prime \(p\), the

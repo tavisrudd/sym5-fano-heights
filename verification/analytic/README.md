@@ -17,7 +17,7 @@ determinant and $`q_0=1/(2^{13}11^3)`$.
 | Input for the derivative | Upper bound on relative radius of $`\kappa`$ | Upper bound on absolute relative discrepancy |
 | --- | ---: | ---: |
 | Functional equation | $`5.08\cdot10^{-45}`$ | $`5.08\cdot10^{-45}`$ |
-| Functional equation and $`L(3)=0`$ | $`3.21\cdot10^{-49}`$ | $`3.21\cdot10^{-49}`$ |
+| Functional equation and $`L(3)=0`$ | $`3.208\cdot10^{-49}`$ | $`3.208\cdot10^{-49}`$ |
 
 Both signed intervals contain zero. The entries in
 [comparison.json](comparison.json) are outward decimal endpoints and
@@ -66,8 +66,8 @@ imports §6 of [*Fano Surfaces of Cubic Threefolds and a Rank-Two Selmer
 Group for the Symmetric Fifth Power of an Elliptic Curve*](https://github.com/tavisrudd/sym5-fano-selmer) for the local
 factors, entire continuation, strip boundedness and functional
 equation. The first row retains the completed constant term
-$`2L(3)`$. The second row assumes $`L(3)=0`$, which follows under
-either (P) or (D) of Section 6.5 by [Theorem 1.2 of v0.7.0](https://github.com/tavisrudd/sym5-fano-selmer). The normalization uses the minimal model
+$`2L(3)`$. The second row uses the double zero proved in
+[Theorem 1.2 of v0.9.0](https://doi.org/10.5281/zenodo.25263800). The analytic replay does not check this theorem. The normalization uses the minimal model
 $`y^2=x^3-x^2-77x+289`$ with discriminant $`-2^8 11^3`$ and Néron
 differential $`dx/(2y)`$. The quintic conductor is $`2^{12}11^5`$, the
 root number is $`+1`$, and the bad Euler factors at 2 and 11 are

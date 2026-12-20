@@ -54,10 +54,10 @@
    \draw[secondary] (\x,.88)--(\x,1.12);
    \node[below=3pt] at (\x,1) {$\lab$};}
  \draw[red,dashed] (6,1.12)--(6,3.7);
- \draw[solidline,line width=2pt] (3.46,2)--(8.54,2);
- \foreach \x in {3.46,8.54}\draw[blue,fill=white,line width=1pt] (\x,2) circle(2.5pt);
- \node[blue,above=4pt] at (3.46,2) {$-0.508$};
- \node[blue,above=4pt] at (8.54,2) {$+0.508$};
+ \draw[solidline,line width=2pt] (4.396,2)--(7.604,2);
+ \foreach \x in {4.396,7.604}\draw[blue,fill=white,line width=1pt] (\x,2) circle(2.5pt);
+ \node[blue,above=4pt] at (4.396,2) {$-0.3208$};
+ \node[blue,above=4pt] at (7.604,2) {$+0.3208$};
  \fill[red] (6,2) circle(3pt);
 }
 \begin{document}\color{ink}\sizeat{10.5}{12.6}
@@ -78,10 +78,10 @@
 \ruler
 \node[red,above] at (6,3.7) {\large zero error};
 \node at (6,5.1) {\Large $\displaystyle\frac{1}{2^{13}\cdot11^3}$};
-\node at (6,-.1) {relative error in units of $10^{-44}$};
+\node at (6,-.1) {relative error $q/q_0-1$ in units of $10^{-48}$};
 \end{tikzpicture}
 \gap\raggedright
-\captionline{\argumentlabel{numerical evidence}\enspace Compare the central second derivative of a symmetric fifth-power $L$-function with the height determinant of two Fano cycles. This is the only fraction in the certified interval for the normalized ratio with denominator at most $10^{44}$. Could the ratio still be irrational?}
+\captionline{Divide the leading coefficient of the symmetric fifth-power $L$-function of 176c2 by a period and the height determinant of two Fano cycles. The certified interval for this ratio $q$ contains only one fraction with denominator at most $3.117\cdot10^{48}$, the candidate $q_0$ above. Could $q$ still be irrational?}
 \end{minipage}
 \vfill\hr\vspace{10pt}\repo\hfill\mono{A visual guide in six plates}
 
@@ -233,7 +233,7 @@ with a certified radius of $6.69\cdot10^{-52}$ about the full printed centre.
 \end{panel}
 \takeaway{The comparison cannot test the wall coefficient. It cancels before we take the determinant.}
 
-\plate{4}{THE ANALYTIC SIDE}{The quadratic coefficient of $L$ can be found without assuming $L(3)=0$}
+\plate{4}{THE ANALYTIC SIDE}{The double zero removes the constant term from the calculation}
 {Write $L(s)=L(\mathrm{Sym}^5 E,s)$. The completion $\Phi(z)=G(z)L(3+z)$ is even, and $G(0)=2$.}
 \begin{panel}
 \sub{Turn the contour halfway round}{local argument}
@@ -279,11 +279,11 @@ Let $b=(\log G)'(0)$ and $b'=(\log G)''(0)$. Multiply the two rows, keeping only
 \[
  \frac{L''(3)}2=\bn{\frac{A_3}2}+\rn{\frac{b^2-b'}4 A_1}.
 \]
-Proposition~5.1 retains both terms. If $L(3)=0$, the correction vanishes and the relative error bound in the comparison improves to $3.21\cdot10^{-49}$.
+Proposition~5.1 first keeps both terms. For 176c2, \href{https://doi.org/10.5281/zenodo.25263800}{\textit{sym5-fano-selmer}, v0.9.0, Theorem~1.2} proves by computer-assisted calculation that $L$ has order two at $3$. Thus $A_1=0$.
 \end{panel}
-\takeaway{Evenness belongs to the completion. We can recover the quadratic coefficient of $L$ without assuming a central zero.}
+\takeaway{The dashed product alone gives the leading coefficient $L''(3)/2=A_3/2$.}
 
-\plate{5}{THE COMPARISON}{The interval isolates one fraction with denominator at most $10^{44}$}
+\plate{5}{THE COMPARISON}{Any rival fraction in the interval needs a denominator above $3.117\cdot10^{48}$}
 {Compare the two independently computed numbers. The fraction $1/(2^{13}11^3)$ emerged from their ratio.}
 \begin{panel}
 \sub{Put the answers on one scale}{from the paper}
@@ -297,23 +297,26 @@ $\Omega=u_+^6|u_-|^3/(2\pi)^3$. Here $u_+,u_-$ are the periods of $dx/(2y)$ on p
 \begin{scope}[yshift=-.25cm,y=.80cm]
 \ruler
 \end{scope}
-\node[fill=white,inner sep=2pt] at (6,2.95) {$10^{44}(D\kappa/R-1)$};
+\node[fill=white,inner sep=2pt] at (6,2.95) {$10^{48}(D\kappa/R-1)$};
 \end{fig}
-\captionline{The decimals are shortened. The open endpoints show the proved outer bound after magnification. The signed interval contains zero.}
+\captionline{The decimals are shortened. The open endpoints show the sharper bound on relative error. The certified interval includes zero.}
 \gap
-With $q=\kappa/R$ and $q_0=1/D$, interval arithmetic gives
+Put $q=\kappa/R$ and $q_0=1/D$. Proposition~5.1 gives
 \[
- \left|\frac q{q_0}-1\right|<5.08\cdot10^{-45}
- \qquad\text{(Proposition 5.1).}
+ \left|\frac q{q_0}-1\right|<
+ \begin{cases}
+ 5.08\cdot10^{-45} & \text{keeping both products},\\
+ 3.208\cdot10^{-49} & \text{using }A_1=0.
+ \end{cases}
 \]
 A rational rescaling of a cycle or the pairing changes the ratio by a rational factor. This test cannot choose among such conventions.
 \end{panel}\hfill
 \begin{panel}
 \sub{Try to fit another rational}{visual proof}
-Suppose a different fraction $a/b$ has $1\le b\le10^{44}$. Its relative displacement from $1/D$ has a nonzero integer in the numerator.
+Suppose a different fraction $a/b$ has $1\le b\le10^{48}$. Its relative displacement from $1/D$ has a nonzero integer in the numerator.
 \[
  \left|D\,\frac ab-1\right|=\frac{|Da-b|}{b}
- \ \ge\ \frac1b\ \ge\ 10^{-44}.
+ \ \ge\ \frac1b\ \ge\ 10^{-48}.
 \]
 \begin{fig}
 \ruler
@@ -324,14 +327,17 @@ Suppose a different fraction $a/b$ has $1\le b\le10^{44}$. Its relative displace
 \node at (8.98,4.04) {other fractions};
 \node[red] at (6,4.55) {$1/D$};
 \end{fig}
-\captionline{Relative displacement in units of $10^{-44}$. A rival with the stated denominator must lie at or beyond one of the outer ticks.}
+\captionline{Relative displacement in units of $10^{-48}$. A rival with the stated denominator must lie at or beyond one of the outer ticks.}
 \gap
-So the enclosure contains exactly one rational with denominator at most $10^{44}$. We have no such bound on the denominator of $q$. Even its rationality remains open.
+Use the open endpoints for a tighter test. Any rival in the interval must satisfy $1/b<3.208\cdot10^{-49}$, hence
+\[
+ b>\frac{10^{49}}{3.208}>3.117\cdot10^{48}.
+\]
 \end{panel}
-\takeaway{Forty-four digits isolate a candidate. They cannot establish equality.}
+\takeaway{The interval isolates $1/D$ under a denominator bound. We do not know whether $q$ is rational.}
 
-\plate{6}{THE ARITHMETIC TEST}{The central order is zero or two, and exact agreement remains open}
-{The completion is even and $L''(3)>0$. The central order is zero or two. The quadratic term leads exactly when $L(3)=0$.}
+\plate{6}{THE ARITHMETIC TEST}{Order two is proved. The arithmetic identity remains open.}
+{The quadratic coefficient now gives the leading term. What else would the Bloch--Kato formula require if $q=q_0$?}
 \begin{panel}
 \sub{Count the cosets at five}{local argument}
 Assume the five-adic Selmer space $H^1_f(\mathbb Q,V_5)$ has dimension two. Write $S$ for its primal lattice and $S'$ for the dual lattice inside it. Theorem~6.2 identifies $S'/5S$ as a line in the plane $S/5S$, generated by the image of $A$.
@@ -353,7 +359,7 @@ This explains the factor at five in the index $J=5\cdot2^{j_2}$ used in the lead
 \end{panel}\hfill
 \begin{panel}
 \sub{Cancel the primes we can account for}{from the paper}
-Assume $L(3)=0$ and (H1)--(H5) of §6, covering the motivic basis, realizations, height nondegeneracy and finiteness of the index products and Bloch--Kato groups. Proposition~6.9 makes the normalized leading-term formula equivalent to
+Assume (H1)--(H5) of §6, covering the motivic basis, realizations, height nondegeneracy and finiteness of the index products and Bloch--Kato groups. Proposition~6.9 makes the normalized leading-term formula equivalent to
 \[
  q I^2=\frac{810}{1331}\,2^{k_2}J s.
 \]
@@ -370,5 +376,5 @@ Here $I=180N$ is the cycle index, $s$ the product of Bloch--Kato group orders, a
 \gap
 The last equality still requires $2v_p(N)=v_p(s)$ at every odd prime $p$ and the correct volume and index at two.
 \end{panel}
-\takeaway{The comparison holds without central vanishing. Exact equality and the source of the $2^{13}$ remain open.}
+\takeaway{Order two identifies the leading term. Exact equality and the source of the $2^{13}$ remain open.}
 \end{document}

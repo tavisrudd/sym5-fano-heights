@@ -123,10 +123,10 @@
     "coverage": "absent",
     "declarations": [],
     "objects": "Uncompleted quintic central derivative and its ratio to the absolute determinant",
-    "hypotheses": "Euler factors, continuation, functional equation and primitive period for the first bound. The second bound assumes L(3)=0. Both discrepancy estimates also use the height determinant enclosure.",
-    "conclusion": "Two certified relative radii and two absolute relative-discrepancy bounds",
-    "cautions": "The sharper calculation also uses exact central vanishing. Both discrepancy intervals contain zero.",
-    "statement_sha256": "8930ebe9efeec10e29d193be9d8196cc90d946100268d1995f263ff24985cf0a",
+    "hypotheses": "Euler factors, continuation, functional equation and primitive period for the first bound. The second bound uses RuddOrder, Theorem 1.2. Both discrepancy estimates also use the height determinant enclosure.",
+    "conclusion": "Relative discrepancy below 5.08 × 10⁻⁴⁵ and, using the double zero, below 3.208 × 10⁻⁴⁹.",
+    "cautions": "Both intervals contain zero. The analytic replay takes the double zero as an input.",
+    "statement_sha256": "4aed81e076461fd221b3a65bac6819e73ca0bd70e906f633793415b60f33b56f",
     "terminal_sha256": null
   },
   "prop:fano-saturation": {
@@ -153,10 +153,10 @@
     "coverage": "absent",
     "declarations": [],
     "objects": "Integral primal and dual finite lattices and the real leading-term quotient",
-    "hypotheses": "L(3)=0 together with (H1)–(H5), covering a rank-two motivic basis, realization isomorphisms at every prime, nondegeneracy of the height pairing, finite index products and finite Bloch–Kato quotients.",
+    "hypotheses": "RuddOrder, Theorem 1.2 and (H1)–(H5), covering a rank-two motivic basis, realization isomorphisms at every prime, nondegeneracy of the height pairing, finite index products and finite Bloch–Kato quotients.",
     "conclusion": "Necessary and sufficient determinant-line equation, with the arithmetic seven-primary unit and the five-primary dual index evaluated; at the proposed center the residual factor is exactly 2^(10+k₂+j₂).",
-    "cautions": "The arithmetic unit at seven is independent of central vanishing and rationality of the real quotient. The quadratic coefficient is leading only under central vanishing.",
-    "statement_sha256": "683c12ef3be3fcc418588716e01753dc348cbdaf55c7ad5f82cebe2be71c80ea",
+    "cautions": "The arithmetic unit at seven is independent of central vanishing and rationality of the real quotient.",
+    "statement_sha256": "273a71e1aa787ca327128c8826c11b5d6eb78ece8d8b7e69622206c6123d165a",
     "terminal_sha256": null
   },
   "prop:marked-source-specialization": {
@@ -677,6 +677,16 @@
     "conclusion": "All three primitive factors have simple central zeros with positive first derivatives. The symmetric fifth power has exact order three.",
     "cautions": "No assertion on the higher component heights. No numerical derivative input.",
     "statement_sha256": "58a5b9f8f9e9b155e495b89271867a1e8822a479d822061876d4e3ac77905481",
+    "terminal_sha256": null
+  },
+  "prop:quotient-gap": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Reduced numerator and denominator of q/q₀ and odd parts of the index and group order",
+    "hypotheses": "A distinct rational q. Arithmetic consequences additionally require (H1)–(H5) and the normalized leading-term formula.",
+    "conclusion": "Both reduced terms exceed 3.117 × 10⁴⁸, as does at least one uncancelled odd part in the arithmetic comparison. For a rational square ratio the bound becomes 3.88 × 10⁹⁷.",
+    "cautions": "Neither rationality nor the square condition is proved.",
+    "statement_sha256": "7dc11761ff704dd39b7be023908bdb15197d741f08953dcce4782d86d0cdce08",
     "terminal_sha256": null
   }
 }

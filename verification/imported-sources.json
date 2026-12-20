@@ -2,7 +2,7 @@
   "Rudd": {
     "citation": "Rudd",
     "pinpoint": "v0.7.0, Lemma 2.2, Definition 2.3, Propositions 2.4 and 2.6, Definition 2.10, Lemma 3.3, proof of Theorem 3.2, Theorems 1.1 and 6.14, §6.10, Lemmas 6.1–6.3 and Theorem 1.2 with §6.5",
-    "used": "Marked maps and specialization, integral basis and discrete quotient at seven, local factors, continuation, functional equation and positive second derivative. Conditional central vanishing.",
+    "used": "Marked maps and specialization, integral basis and discrete quotient at seven, local factors, continuation, functional equation and positive second derivative.",
     "conventions": [
       {
         "aspect": "cycle normalization",
@@ -12,7 +12,7 @@
       {
         "aspect": "analytic order",
         "requirement": "Theorem 1.2 gives order zero or two for the uncompleted fifth symmetric power of 176c2 at s=3. Its conclusion of order two assumes (P) or (D).",
-        "matched": "The first comparison retains the completed constant term. The second comparison and the leading-term criterion explicitly assume L(3)=0. Either (P) or (D) suffices for this extra hypothesis."
+        "matched": "The first comparison retains the completed constant term. For the second comparison we import exact central order separately."
       }
     ]
   },
@@ -686,6 +686,18 @@
         "aspect": "level",
         "requirement": "Use the primitive character of the imaginary quadratic field and infinity type one for weight two.",
         "matched": "The weight-two form of 4356c2 has CM by Q(sqrt(-3)). Its level is 4356. The primitive cube has smaller conductor at 2."
+      }
+    ]
+  },
+  "RuddOrder": {
+    "citation": "RuddOrder",
+    "pinpoint": "v0.9.0, Theorem 1.2, DOI 10.5281/zenodo.25263800",
+    "used": "Exact central order two for the narrower enclosure and the leading coefficient.",
+    "conventions": [
+      {
+        "aspect": "analytic normalization",
+        "requirement": "Uncompleted fifth symmetric power of 176c2 at s=3.",
+        "matched": "Same curve, Euler factors and central point. The coefficient of (s−3)² is the second derivative divided by two."
       }
     ]
   }
