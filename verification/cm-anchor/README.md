@@ -38,12 +38,11 @@ functional-equation test. The implementation cites Martin and Watkins,
 
 The optional Hecke calculation uses 38 decimal digits of working precision.
 Its three computed central derivatives are approximately 4.071055,
-3.170359 and 3.933984 for powers 1, 3 and 5. These are numerical
-approximations, not interval enclosures: neither their nonvanishing nor the
-precise order of vanishing is certified here. The sign computation does not
-use `lfunorderzero`; the optional numerical script calls it at the actual
-center with its default precision. The signs give odd analytic order for
-each factor, provided their standard functional equations apply.
+3.170359 and 3.933984 for powers 1, 3 and 5. These numerical approximations serve as comparisons.
+The proof of exact order three in Appendix B uses no numerical
+derivative values. The sign computation does not use `lfunorderzero`. The
+optional numerical script calls it at the actual centre with its
+default precision.
 
 The smoothness test constructs the marked cubic from its ten-triple orbit
 and computes ranks of the degree-six Jacobian span modulo 23. Rank 210

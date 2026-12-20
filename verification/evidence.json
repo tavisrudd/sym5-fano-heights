@@ -103,7 +103,7 @@
     "replay_scope": "Rebuilds the degree-six Jacobian matrix, checks a 204-square minor and tests six points. Separation by degree-six forms gives exhaustion over the algebraic closure. The determinant and optional Ergodis rank checks share the definition of the cubic."
   },
   "cm-factor-signs": {
-    "role": "Model, sign metadata, numerical central derivatives and product cross-check at the self-reciprocal CM fibre. The projector identities follow algebraically.",
+    "role": "Model, sign metadata, numerical central derivatives and product cross-check at the self-reciprocal CM fibre. The projector identities follow algebraically. The analytic proof of simplicity is independent of these numerical comparisons.",
     "checksum_manifest": "verification/cm-anchor/SHA256SUMS",
     "commands": [
       "bash verification/cm-anchor/replay.sh",

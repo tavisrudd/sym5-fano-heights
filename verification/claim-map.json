@@ -668,5 +668,15 @@
     "cautions": "No evaluation of H3, H5 or their sum. The analytic rank is imported independently of the interval transport.",
     "statement_sha256": "ed5255b565820f7713ea5f834aef9fd68a0cc6eaaf8793dc3cb232bd1b57a572",
     "terminal_sha256": null
+  },
+  "prop:cm-order": {
+    "coverage": "absent",
+    "declarations": [],
+    "objects": "Primitive CM factors at z=27 for 4356c2",
+    "hypotheses": "CM by Q(sqrt(-3)), elliptic conductor 4356 and the stated model",
+    "conclusion": "All three primitive factors have simple central zeros with positive first derivatives. The symmetric fifth power has exact order three.",
+    "cautions": "No assertion on the higher component heights. No numerical derivative input.",
+    "statement_sha256": "58a5b9f8f9e9b155e495b89271867a1e8822a479d822061876d4e3ac77905481",
+    "terminal_sha256": null
   }
 }

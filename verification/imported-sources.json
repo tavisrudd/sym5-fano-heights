@@ -676,5 +676,17 @@
         "matched": "The CM quotient descends to the stated rational equation."
       }
     ]
+  },
+  "SchuettCM": {
+    "citation": "SchuettCM",
+    "pinpoint": "Theorems 1.1 and 1.4, arXiv v5",
+    "used": "The CM newform comes from a Hecke character. Its level is the absolute field discriminant times the norm of the primitive conductor.",
+    "conventions": [
+      {
+        "aspect": "level",
+        "requirement": "Use the primitive character of the imaginary quadratic field and infinity type one for weight two.",
+        "matched": "The weight-two form of 4356c2 has CM by Q(sqrt(-3)). Its level is 4356. The primitive cube has smaller conductor at 2."
+      }
+    ]
   }
 }

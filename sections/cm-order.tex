@@ -1,0 +1,180 @@
+\subsection{Three simple zeros at the CM fibre}
+
+The height calculation singles out the elliptic factor. On the analytic
+side we can treat all three factors alike. In each differentiated Mellin
+integral, the first Fourier term exceeds the sum of the absolute values
+of all remaining terms. The gaps in the support of the CM series make
+this estimate possible.
+
+\begin{proposition}[Central order at \(z=27\)]\label{prop:cm-order}
+\coverage{absent}\imports{CMRank,BCDT,SchuettCM}
+For \(E=E_{27}\) and its CM character \(\psi\), let \(F_k\) denote
+the primitive Hecke \(L\)-function of \(\psi^k\). For \(k=1,3,5\)
+we have
+\[
+ F_k((k+1)/2)=0,\qquad F'_k((k+1)/2)>0.
+\]
+In particular \(L(\Sym^5 E,s)\) has order three at \(s=3\), with
+third Taylor coefficient \(F'_1(1)F'_3(2)F'_5(3)>0\).
+\end{proposition}
+
+\begin{proof}
+\emph{The primitive characters.}
+Write \(K=\Q(\sqrt{-3})\), let \(\mathcal O\) be its maximal order
+and put \(\mathfrak p=(\sqrt{-3})\).
+The weight-two newform of \(E\) has level \(4356\)
+\cite{CMRank,BCDT}. It has CM by \(K\), since at inert good primes
+Frobenius exchanges the two CM lines and has trace zero.
+The CM correspondence and level formula
+\cite[Theorems 1.1 and 1.4]{SchuettCM} give a Hecke character of
+infinity type one with \(3\mathrm N\mathfrak f=4356\).
+Both 2 and 11 are inert, so \(\mathfrak f=(2)\mathfrak p(11)\).
+The finite characters at 2 and 3 have orders three and two by
+primitivity. At 11 the order is two, since \(E\) is the quadratic
+twist by 11 of \(y^2=x^3-15x-22\), of discriminant \(6912\).
+Thus inertia acts by a ramified quadratic character even over the
+unramified quadratic extension at 11.
+
+Let \(\psi_k\) be the primitive character inducing \(\psi^k\),
+of conductor \(\mathfrak f_k\). Only cubing removes a conductor
+factor, the one at 2. Thus
+\[
+ \mathfrak f_1=\mathfrak f_5=\mathfrak f,\qquad
+ \mathfrak f_3=\mathfrak p(11),\qquad
+ d_k=\sqrt{3\mathrm N\mathfrak f_k},\qquad
+ (d_1,d_3,d_5)=(66,33,66).
+\]
+In particular \(F_3\) includes its Euler factor at 2.
+Each conjugate pair in the fifth symmetric power restricts over
+\(K\) to the two distinct characters \(\psi_k\mathrm{Norm}^{(5-k)/2}\)
+and its conjugate. Conjugation exchanges the lines, so the pair is
+the induction of either character. Taking local inertia invariants
+in this direct sum gives the product of
+Remark~\ref{rem:cm-factor-heights} also at the bad primes.
+
+\emph{The sign.}
+Fix \(k\), write \(h=(k+1)/2\), \(d=d_k\), \(c=2\pi/d\) and
+\(F_k(s)=\sum a_n n^{-s}\). Choose the embedding for which
+\(\psi_k((a))=\lambda(a)a^k\), with \(\lambda\) the finite
+character modulo \(\mathfrak f_k\), extended by zero on nonunits.
+The Eisenstein integers form a principal ideal domain and have six units. Hence
+\[
+ \Theta(t)=\sum_{n\ge1}a_n e^{-cnt}
+   =\frac16\sum_{a\in\mathcal O}\lambda(a)a^k
+                      \exp(-2\pi t|a|^2/d).
+\]
+On residue units, \(\lambda(\bar a)=\lambda(a)^{-1}\).
+Indeed conjugation inverts the cubic character at 2 and preserves
+the quadratic characters at 3 and 11.
+
+For the pairing \(\mathrm{Tr}_{K/\Q}(a\bar b)\) the dual of
+\(\mathfrak f_k\) is \(d^{-1}\mathcal O\),
+since \(\mathfrak f_k\mathfrak p=(d)\) and \(\mathfrak p\)
+is the different. Its original lattice has plane covolume
+\(d\sqrt{\mathrm N\mathfrak f_k}/2\).
+Poisson summation on each coset gives
+\[
+ \Theta(t)=(-i)^k\frac{G}{\sqrt{\mathrm N\mathfrak f_k}}\,
+ t^{-2h}\Theta(1/t),\qquad
+ G=\sum_{a\bmod\mathfrak f_k}\lambda(a)
+               e^{2\pi i\mathrm{Tr}_{K/\Q}(a)/d}.
+\]
+In fact the Fourier transform with negative phase at \(b/d\) is
+\((d/2t)(-ib/t)^k\exp(-2\pi|b|^2/(dt))\), by differentiating the
+Gaussian. The finite sum with \(a\bar b\) in the phase is
+\(\lambda(b)G\) by substitution for invertible \(b\), and vanishes
+otherwise by primitivity.
+
+At each \(p\mid d\) the Chinese remainder theorem scales the trace
+in the additive character modulo \(p\) by \((d/p)^{-1}\).
+At 2, when present, the sum on \(\F_4\) is \(1-\omega-\omega^2=2\)
+for a primitive cube root \(\omega\), since 1 has trace zero.
+At 11 the quadratic character is one on the ten nonzero elements
+of the trace-zero line \(i\F_{11}\) in \(\F_{121}\), since
+\(i^2=-1\) and \(i\) has norm one. All nonzero trace fibres have
+the same character sum by scaling, hence each has sum \(-1\).
+The Gauss sum is therefore 11. At 3 the trace is twice the residue
+modulo \(\mathfrak p\). The multiplier \(2/(d/3)\) modulo 3 is
+\(-1\) for \(d=66\) and \(+1\) for \(d=33\). This gives
+\(-i\sqrt3\) and \(+i\sqrt3\), respectively. Thus
+\((-i)^kG/\sqrt{\mathrm N\mathfrak f_k}=-1\) in every case.
+
+\emph{The first term.}
+Splitting the Mellin integral at one now gives
+\[
+ c^{-h-s}\Gamma(h+s)F_k(h+s)=
+ \int_1^\infty \Theta(t)t^{h-1}(t^s-t^{-s})\,dt .
+\]
+The right side is entire and odd. Differentiating at zero and
+substituting \(u=cnt\) gives
+\[
+ \frac{\Gamma(h)}2 F'_k(h)
+ =\sum_{n\ge1}\frac{a_n}{n^h}W_h(cn),\qquad
+ W_h(x)=\int_x^\infty u^{h-1}e^{-u}\log(u/x)\,du .
+\]
+Exponential decay justifies both operations. Integration by parts
+gives \(W_1(x)=\int_x^\infty e^{-u}\,du/u\) and
+\[
+ W_2(x)=e^{-x}+W_1(x),\qquad
+ W_3(x)=(x+3)e^{-x}+2W_1(x).
+\]
+All three weights decrease. For \(0<x<1\), integration up to one
+gives \(W_1(x)>\log(1/x)-1+x\). We have \(0.19<c<0.20\)
+for \(k=3\) and \(0.095<c<0.10\) otherwise. Using
+\(\log 5>1.5\), \(\log 10>2.1\) and \(e^{-x}>1-x\), the first
+terms for \(k=1,3,5\) exceed \(1.20,1.50,5.19\), respectively.
+
+\emph{The remaining terms.}
+The ideal sum gives \(|a_n|/n^h\le\tau(n)/\sqrt n\le2\),
+where \(\tau\) counts divisors. Inert primes occur only to even
+exponents, and for a pure inert power the bound improves to
+\(1/\sqrt n\). Multiples of 3 and 11 are absent. Thus only
+\(n\equiv1\bmod 3\) contribute, and for \(k=1,5\) only
+\(n\equiv1\bmod 6\).
+
+Use \(W_1(x)\le e^{-x}/x\). In the table \(x=0.19n\) for \(k=3\)
+and \(x=0.095n\) for \(k=5\). The last column bounds the absolute
+summand using \(W_h(cn)\le W_h(x)\le e^{-x}B_h(x)\), where
+\(B_2(x)=1+1/x\) and \(B_3(x)=x+3+2/x\).
+All decimals are rational bounds. The exponential column follows
+by multiplying \(0.83\) or \(0.91\) by successive powers of
+\(q=0.57\), since \(e^{-0.19}<0.83\), \(e^{-0.095}<0.91\)
+and \(e^{-0.57}<q\) by the cubic Taylor lower bound for \(e^x\).
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+\(k\)&\(n\)&\(|a_n|/n^h\)&\(e^{-x}\)&\(B_h(x)\)&Absolute term\\
+\midrule
+3&4&.50&.48&2.32&.56\\
+ &7&.76&.27&1.76&.37\\
+ &13&.56&.09&1.41&.08\\
+\midrule
+5&7&.76&.52&6.7&2.65\\
+ &13&.56&.30&5.9&1.00\\
+ &19&.46&.17&6.0&.47\\
+ &25&.20&.10&6.3&.13\\
+ &31&.37&.056&6.7&.14\\
+ &37&.33&.032&7.1&.08\\
+ &43&.31&.018&7.6&.05\\
+\bottomrule
+\end{tabular}
+\end{center}
+For \(k=3\), at \(n=16+3j\) we have \(e^{-x}<0.051q^j\)
+and \(B_2(x)<1.33\). The tail is below
+\(2\cdot0.051\cdot1.33/(1-q)<0.32\).
+For \(k=5\), at \(n=49+6j\) we have \(e^{-x}<0.011q^j\)
+and \(B_3(x)<8.1+0.57j\). The tail is below
+\[
+ 2\cdot0.011\left(\frac{8.1}{1-q}+
+                  \frac{0.57q}{(1-q)^2}\right)<0.47.
+\]
+Including the table gives bounds \(1.33\) and \(4.99\) after the
+first term. For \(k=1\) use the bounds at 7 and 13 from the second
+block and sum geometrically from 19. This gives
+\[
+ \frac{0.76\cdot0.52}{0.665}+\frac{0.56\cdot0.30}{1.235}
+ +\frac{2\cdot0.17}{1.805(1-q)}<1.18 .
+\]
+In each case the first term dominates. Multiplying the three
+linear terms proves the assertion.
+\end{proof}

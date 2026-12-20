@@ -115,6 +115,10 @@ digraph dependencies {
   "prop:cm-graph" -> "GZ" [label="imports"];
   "prop:cm-graph" -> "cmGraph" [label="evidence"];
   "prop:cm-graph" -> "green" [label="evidence"];
+  "prop:cm-order";
+  "prop:cm-order" -> "CMRank" [label="imports"];
+  "prop:cm-order" -> "BCDT" [label="imports"];
+  "prop:cm-order" -> "SchuettCM" [label="imports"];
   "prop:diagonal-anchor-orders";
   "prop:diagonal-anchor-orders" -> "prop:diagonal-chordal" [label="uses"];
   "prop:diagonal-anchor-orders" -> "prop:diagonal-type-ii" [label="uses"];
