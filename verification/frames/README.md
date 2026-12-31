@@ -70,7 +70,7 @@ on the smooth proper normal-crossings compactification.
 With $`Q(e,f)=1`$, the ordered parabolic cup is
 
 ```math
-c_+=\sum_x\operatorname{Res}_x Q(F_{A,x},\alpha_B),
+c_+=\sum_x\mathrm{Res}_x\,Q(F_{A,x},\alpha_B),
 \qquad \nabla F_{A,x}=\alpha_A.
 ```
 
@@ -96,7 +96,7 @@ the arithmetic model and cover conventions.
 
 Over $`k=\mathbf Q(z)`$, put $`D=T_{AA}+[-1]^*T_{AA}`$, using the full-trace
 convention. The signed addition divisor is homologically trivial, so its line
-bundle belongs to $`\operatorname{Pic}^0`$ and inversion negates it. Hence $`D`$
+bundle belongs to $`\mathrm{Pic}^0`$ and inversion negates it. Hence $`D`$
 is geometrically principal. The full trace descends; functions with divisor
 $`D`$ differ by constants on the proper geometrically integral fibre, and
 Hilbert 90 gives a function $`f_0\in k(E^5)^\times`$ with divisor $`D`$.

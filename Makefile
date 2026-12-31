@@ -1,5 +1,6 @@
 SOURCE := sym5_fano_heights
-TEXSHELL ?= nix develop "path:$(CURDIR)\#manuscript" -c
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+TEXSHELL ?= nix develop "path:$(CURDIR)/toolchain\#manuscript" -c
 .PHONY: all manuscript check
 all: manuscript
 manuscript: $(SOURCE).pdf
@@ -29,10 +30,10 @@ release-check: check
 	bash verification/diagonal-haar/replay.sh --check
 	python3 verification/analytic/replay.py
 	nix develop "path:$(CURDIR)/verification/arithmetic" -c bash verification/arithmetic/replay.sh
-	nix develop "path:$(CURDIR)#family" -c bash verification/cm-anchor/replay.sh
+	nix develop "path:$(CURDIR)/toolchain#family" -c bash verification/cm-anchor/replay.sh
 
 .PHONY: visual visual-update
 visual visual-update:
-	nix develop "path:$(CURDIR)#visual" -c \
+	nix develop "path:$(CURDIR)/toolchain#visual" -c \
 		env SOURCE_DATE_EPOCH=1797292800 FORCE_SOURCE_DATE=1 TZ=UTC LC_ALL=C \
 		python3 visual_proof/build.py $(if $(filter visual-update,$@),--update)
